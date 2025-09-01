@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-community
+langgraph
+langchain-qwq
+pandas
+psycopg2-binary
+python-dotenv
+streamlit
+tavily-python
+requests
+pydantic
